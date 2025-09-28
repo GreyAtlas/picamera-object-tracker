@@ -6,6 +6,10 @@ Object detection and tracking are implemented using the OpenCV library.
 
 Currently uses Haar Cascades or Background subtraction for object detection and CSRT, MOSSE or KCF for object tracking.
 
+The Haar method is configured to detect faces, while the Background Subtraction method will generally detect moving objects. By default detection is run every 30 frames, and then the object is tracked with the configured tracking method. Multiple objects can be tracked at the same time.
+
+Detections are displayed for a single frame with a blue bounding box, tracking is displayed with a green bounding box. 
+
 # Usage
 
 It can be built and installed as a python module: 
